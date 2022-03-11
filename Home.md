@@ -1,4 +1,3 @@
-Welcome to the Europa wiki!
 # Europa Project
 
 ## Initial Phase - fish AI POC
