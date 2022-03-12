@@ -12,3 +12,6 @@ This project is currently in its infancy. Currently there is a single scene whic
 
 ## Links to Stuff
 
+> [Fish Behavior Concepts](https://github.com/jtarr10/Europa/wiki/Fish-Behavior-Design)
+
+> [Unity Flocking Tutorial](https://learn.unity.com/tutorial/flocking#5e0bbe77edbc2a20b23f1a8a)
